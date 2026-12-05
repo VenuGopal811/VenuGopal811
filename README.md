@@ -15,7 +15,7 @@
 | **Class** | B.Tech CSE (AI & ML), 3rd Year — GLA University, Mathura |
 | **Guild Rank** | Treasurer & Lead Organizer, Droid Club |
 | **Main Quest** | Applied agentic AI systems |
-| **Certifications** | Microsoft Azure AZ-900, AI-900 |
+| **Certifications** | Microsoft Azure AZ-900, AI-900, DP-900 |
 | **Party Members** | English, Hindi |
 
 ---

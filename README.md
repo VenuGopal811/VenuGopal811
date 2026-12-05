@@ -4,7 +4,7 @@
 
 *"I don't find bugs. Bugs find me."*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0078D4&center=true&vCenter=true&width=550&lines=Venugopal+%28Venu%29;3rd-Year+CSE+%28AI+%26+ML%29%2C+GLA+University;Treasurer+%26+Lead+Organizer%2C+Droid+Club;Building+Agentic+AI+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0078D4&center=true&vCenter=true&width=550&lines=Venugopal+%28Venu%29;3rd-Year+CSE+%28AI+%26+ML%29%2C+GLA+University;Building+Agentic+AI+Systems)](https://git.io/typing-svg)
 
 ---
 

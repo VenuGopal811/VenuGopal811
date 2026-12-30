@@ -53,6 +53,7 @@
 - **LabFlow** — Django-based lab management system for a diagnostic lab's full visit-to-report workflow. FastAPI/React version also designed. 🧪
 
 - **Blood Bank Management System** — Full donor management, inventory, cross-match, and issue tracking for a blood bank, built in Django. In progress. 🩸
+- Contributor to **[OWASP legacy2mcp](https://github.com/OWASP/legacy2mcp)**: wrote the Dynamics 365 (Dataverse) connection guide, merged in [PR #419](https://github.com/OWASP/legacy2mcp/pull/419). 🛡️
 - Collaborator on **[SpendOS](https://github.com/kk161205/SpendOS)** — an AI-driven procurement platform (FastAPI, LangGraph, LangChain, Groq, PostgreSQL, React 19). 🧾
 
 ---

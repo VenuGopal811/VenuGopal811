@@ -14,7 +14,7 @@
 |---|---|
 | **Class** | B.Tech CSE (AI & ML), 3rd Year — GLA University, Mathura |
 | **Main Quest** | Applied agentic AI systems |
-| **Certifications** | Microsoft Azure AZ-900, AI-900, DP-900 |
+| **Certifications** | Microsoft SQL AI Developer Associate (DP-800), Azure DP-900, AI-900, AZ-900 |
 | **Party Members** | English, Hindi |
 
 ---
